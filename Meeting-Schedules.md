@@ -3,4 +3,4 @@
 
 - Introduce and get contact info
 - Plan out meeting times
-- Familiarize with Godot 
+- Create some tentative first tasks 
