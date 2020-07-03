@@ -4,3 +4,12 @@
 - Introduce and get contact info
 - Plan out meeting times
 - Create some tentative first tasks 
+
+**7/6/2020**
+**11:30-12:30**
+
+**7/8/2020**
+**11:30-12:30**
+
+**7/10/2020**
+**11:30-12:30**
