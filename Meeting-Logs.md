@@ -39,5 +39,4 @@
 - Madeline is 21, Ted is 15-16, Sam is 10-11, and Rose is 12-13
 - Keys vs. WASD - keys easier to use on Tabitha's end, so decided on keypad
 - Goals for Tabitha - work on health and money systems, as well as walking around, and possibly work on the inn systems and TPK system
-- Goals for Mikael - inn interface, any temps Tabitha needs, possibly some character sprites
-
+- Goals for Mikael - any temps Tabitha needs, overworld background, concepts for battle scene
