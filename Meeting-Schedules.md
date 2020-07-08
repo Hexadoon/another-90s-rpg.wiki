@@ -13,8 +13,8 @@
 **7/8/2020**
 **11:30-12:30**
 
--Discuss completed work
--Plan goals for Friday
+- Discuss completed work
+- Plan goals for Friday
 
 **7/10/2020**
 **11:30-12:30**
