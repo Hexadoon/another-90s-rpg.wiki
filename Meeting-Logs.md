@@ -1,21 +1,17 @@
-**Friday**
-**7/3/2020**
-**3:30-4:30**
+**Wednesday**
+**7/8/2020**
+**11:30-12:00**
 
-- Everyone introduced themselves, and contact information was changed for the wiki.
-- Focus of the project will be on combat: most important part of the game is the combat system
-- Decided that characters on the over-world would follow one central character, Earthbound-style
-- Visual inspiration - Earthbound, other 1990s style RPGS, set in America
-- Over-world map will NOT be at a 45-degree angle; battle maps will be tilted, though
-- Different over-world and battle spirits needed for the changes in angles
-- Meetings were set for Monday, Wednesday, Friday at 11:30 AM, and estimated to last between 30 minutes and 45 minutes
-- Debated between art styles (pixel or more illustrated look)
-- Possibility to implement defense system in the future? Might be a future development if the rest of the combat, reward, and healing systems are finished on time
-- Actual combat mechanics will be implemented a little later - plan is to originally start with a combat interface, and basics of a rewards system
-- Tabitha plans on checking out one of the Paper Mario games to get a feel for how the RPG combat should feel
-- The project will be made with Godot
-- Decided that if the entire team is wiped out, the player will be reset to their last healing point; not want to have to implement a saving system as well in only one month (which is totally understandable)
-- No work over the weekend! See everyone on Monday :)
+- Tabitha's computer is broken! :( Should be fixed by tonight, but only have tomorrow to complete any tasks, so probably no coding today
+- Mikael and Tabitha posted updates in the Discord for their work from Monday and Tuesday
+- Mikael drew up concepts for the battle scenes - decided that sideways was a little too clunky, but 45-degrees could become too much, so Mikael will concept something that's in-between the two
+- Discussed way to signal to player when to properly dodge/block attacks - monster moves into path of their target, then goes in for the attack so player knows who is being targeted
+- Ranged will line up with their target in the same way, but from farther away
+- Mikael will work on character concepts - but needs to know more about the characters in order to do that - as well as temp battle screens, and if possible, concept the inn a little bit more
+- Tabitha to begin to work on the combat scenes, as well as rewards system
+- Sam and Rose will likely not be in the tutorial - only Madeline and Ted
+- Mushroom enemies for tutorial are biped, but have just learned to walk so not too great at it
+- Tabitha will look into JSON stuff for dialogue in the future 
 
 **Monday**
 **7/6/2020**
@@ -40,3 +36,22 @@
 - Keys vs. WASD - keys easier to use on Tabitha's end, so decided on keypad
 - Goals for Tabitha - work on health and money systems, as well as walking around, and possibly work on the inn systems and TPK system
 - Goals for Mikael - any temps Tabitha needs, overworld background, concepts for battle scene
+
+**Friday**
+**7/3/2020**
+**3:30-4:30**
+
+- Everyone introduced themselves, and contact information was changed for the wiki.
+- Focus of the project will be on combat: most important part of the game is the combat system
+- Decided that characters on the over-world would follow one central character, Earthbound-style
+- Visual inspiration - Earthbound, other 1990s style RPGS, set in America
+- Over-world map will NOT be at a 45-degree angle; battle maps will be tilted, though
+- Different over-world and battle spirits needed for the changes in angles
+- Meetings were set for Monday, Wednesday, Friday at 11:30 AM, and estimated to last between 30 minutes and 45 minutes
+- Debated between art styles (pixel or more illustrated look)
+- Possibility to implement defense system in the future? Might be a future development if the rest of the combat, reward, and healing systems are finished on time
+- Actual combat mechanics will be implemented a little later - plan is to originally start with a combat interface, and basics of a rewards system
+- Tabitha plans on checking out one of the Paper Mario games to get a feel for how the RPG combat should feel
+- The project will be made with Godot
+- Decided that if the entire team is wiped out, the player will be reset to their last healing point; not want to have to implement a saving system as well in only one month (which is totally understandable)
+- No work over the weekend! See everyone on Monday :)
