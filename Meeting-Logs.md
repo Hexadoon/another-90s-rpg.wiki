@@ -1,3 +1,18 @@
+**Friday**
+**7/10/2020**
+**11:30-12:00**
+
+- Looked at Mikael's character designs - love the looks, but Sam needs to be shorter
+- Going for pixel-art style - concept art will focus on that, including battle field for Tabitha
+- Discussion about HP after battle - should be left with 1 HP afterwards so they can find an inn
+- For the future: working on dialogue, actually coding the fighting/attacking mechanics
+- Next up is to work further on character designs, and then work on the actual character sprites - need sprites for walking, battle, etc...
+- This weekend will be mostly brainstorming how to do the above things
+- Layout of the woods - start with initial corridor, which has the battle with the first couple of mushrooms, then into a clearing where Sam is, and then into a larger forest area, then into another open area where the player will find Rose
+- Inns only appear going into the second town because the first town has Madeline's house as a free place to heal up
+- AP stat for attacks rather than MP
+- See everyone on Monday! :D
+
 **Wednesday**
 **7/8/2020**
 **11:30-12:00**
