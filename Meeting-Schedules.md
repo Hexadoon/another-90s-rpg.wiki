@@ -21,3 +21,21 @@
 
 - Discuss completed work
 - Create future goals
+
+**7/13/2020**
+**11:30-12:30**
+
+- Plan goals for Wednesday
+
+**7/15/2020**
+**11:30-12:30**
+
+- Discuss completed work
+- Plan goals for Friday
+
+**7/17/2020**
+**11:30-12:30**
+
+- Discuss completed work
+- Create future goals
+- Have fun
