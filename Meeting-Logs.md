@@ -1,3 +1,18 @@
+**Monday**
+**7/13/2020**
+**11:30-12:00**
+
+- Discussion between whether or not to work on character sprites of the forest path - will work on character sprites
+- Also decide on vertical forest path
+- Wednesday - walking animation, then forest path if have time
+- Fighting mechanics - not sure if it will be finished by Wednesday, but going to try
+- Character animations and attacks - basic non-flashy attacks; not that many special attacks, about one for each character
+- Question about files - how to actually play the game
+- Download files, create new project, drag new files into Godot; Project -> Project Settings -> Autoload
+- Can paste new script as needed into file, or delete old files and upload new ones
+- Mushroom guys - thick mushrooms, 2 1/2' to 3' mushrooms; will look like mushrooms when still until revealed to be alive
+- Mushrooms have different basic colors, with Steve and Carl as unique versions to signify their specialness
+
 **Friday**
 **7/10/2020**
 **11:30-12:00**
