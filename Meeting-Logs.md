@@ -1,3 +1,14 @@
+**Wednesday**
+**7/15/2020**
+**11:30-12:00**
+
+- Discussed ending goals for the project - what we expect to finish by the end of the month - which are listed at the end of the rough planning document
+- Decided on fully-body tackle when a character decides to hit one of the enemies
+- Characters will jump forward to attack, jump back into position and then idle in position
+- Mikael will work on the over-world forest design and battle animations
+- Tabitha will work on the combat system for Friday; will also look into text files for dialogue if she has time at the end of the project
+- Jackbox on Friday if everyone's free! :D See y'all Friday!
+
 **Monday**
 **7/13/2020**
 **11:30-12:00**
