@@ -1,3 +1,12 @@
+**Friday**
+**7/17/2020**
+**11:30-12:00**
+
+- Tabitha's plans for next week - action commands are not working so fixing those, timing-based bugs
+- Mikael's plans for next week - mushroom sprites, then battle scene sprites, and menu designs if need more work but not as necessary in Godot
+- Mushrooms look not cuddly, necessarily, but cute
+- do enemies have more over-world movement sprites - won't have to do movement animations, just idle ones
+
 **Wednesday**
 **7/15/2020**
 **11:30-12:00**
