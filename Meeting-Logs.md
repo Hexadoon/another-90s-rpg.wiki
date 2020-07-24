@@ -1,3 +1,31 @@
+**Wednesday**
+**7/22/2020**
+**11:30-12:00**
+
+- Graphics - attack animations and backgrounds still needed, as well as possible pick-up items over the weekend
+- No other weapons need to be designed
+- Over weekend, Mikael might redo the first background with more houses on it, as well as create the forest path and clearing
+- Also need to think about the interior of Maddie's house
+- Tabitha is going to work on the start screen and the XP system
+- Mikael is going to work on the battle sprites - discussed use of 1st special attack option for all characters, no need for more than that at the moment
+- Discussed Madeline's healing - supposed to do damage first, but wasn't - worked out that instead of healing on Maddie's turn, it will heal on the affected player's turn instead
+- Decided against MGL Damage/MGL Defense for now
+- Need explosions for Sam's special attack and sand for Rose's Pocket Sand
+- Also need extra sprite for Sam's card attack, flicking and such
+- Hierarchy of priorities: animations, background, props
+- Lindsay will begin to work on the readme.me and such
+- Diner in the town: need sprite of the man in the diner
+- Need to find music and sound effects - music, sand, walking, cheers for Ted's attack...
+- Melee attacks - jump in, jump out - jumping easier to animate than running in and out on Tabitha's end
+
+**Monday**
+**7/20/2020**
+**11:30-12:00**
+
+- Demo looks good for gameplay
+- Mikael will create background for battle scenes, battle sprites
+- Tabitha will input the sprites animations into battle scenes, pause screen
+
 **Friday**
 **7/17/2020**
 **11:30-12:00**
