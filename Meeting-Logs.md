@@ -1,3 +1,15 @@
+**Friday**
+**7/24/2020**
+**11:30-12:00**
+
+- Plan to input sounds today, as well as finish and input battle animations over the weekend
+- Backgrounds aim to be finished early next week
+- Priority for backgrounds: could reuse assets as needed, especially houses and such, but the interior of Maddie's house is the only one that can't be made from reused assets
+- Won't have full tutorial, but start and pause menus with have the controls built into them for the player to view at any time
+- No dialogue boxes needed if only need dialogue for the inn
+- Inn could replace of the houses in the town in order to lessen work needed for MVP
+- Houses and inn will be on a separate layer from the background for Tabitha to be able to manipulate them easily
+
 **Wednesday**
 **7/22/2020**
 **11:30-12:00**
